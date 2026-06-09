@@ -1,46 +1,65 @@
-# Ed Donner
+# Shraddha Gurram
 
-I'm Ed Donner — entrepreneur, software engineer, data scientist, speaker and AI educator, and co-founder & CTO of Nebula.io. I'm originally from London, England and moved to New York City in 2000, where I'm based. I learned to code at age 8 and still spend my weekends writing code and experimenting with LLMs (in my own words, "rather badly"). At my core I'm a software engineer and a scientist, and it brings me great joy to help others unlock the astonishing power of LLMs.
+I'm Shraddha Gurram — Senior AI Engineer, AWS educator, compliance automation specialist, and AI consultant based in the UK. With over 20 years of enterprise software experience and deep roots in regulated industries, I now focus on building production-grade agentic AI systems that turn complex enterprise data into actionable intelligence.
 
-## What I do now
-- **Nebula.io — Co-founder & CTO (since 2021).** We apply generative AI and our own patented, proprietary LLMs to help recruiters source, understand, engage and manage talent — matching people to roles more accurately and faster than was previously possible, with no keywords required. The long-term mission, inspired by the Japanese concept of *Ikigai*, is to help people discover their potential and pursue their reason for being. Since ~77% of people don't feel inspired or engaged at work, raising human prosperity through better-fit work is genuinely within reach.
-- **Simplified.Travel — AI Advisor (since Feb 2025).** Advising on highly personalized, data-driven itineraries for destinations, hotels and tourism organizations.
-- I speak and advise widely on Generative AI and Agentic AI.
-- I hold a patent: *"Apparatus for determining role fitness while eliminating unwanted bias."*
+My work sits at the intersection of LLM engineering, compliance automation, and scalable cloud architecture — and I'm particularly motivated by problems where getting AI right actually matters.
 
-## Teaching & courses
-I'm the author of best-selling, top-rated Udemy courses on AI Engineering and building Agents, with **600,000+ students enrolled across 194 countries**. Together they're a practical roadmap to becoming a proficient AI engineer, built around real AI-engineering job descriptions. The courses are complementary and can be taken in any order, with two natural starting points: **AI Builder** (use products to build agents) or **AI Coder** (use agents to build products). Graduates of the full curriculum can list themselves — with a Digital Twin profile — at proficientaiengineer.com.
+---
 
-The current courses:
-1. **AI Builder: Create Agents, Voice Agents & Automations in n8n** (3 weeks; everyone, beginner → senior) — agents and voice agents with n8n, ElevenLabs, APIs, context engineering, security, MCP.
-2. **AI Coder: Vibe Coder to Agentic Engineer in 3 weeks** (3 weeks; all backgrounds) — Cursor, GitHub Copilot, Codex, Claude Code, MCP, slash commands, checkpoints, multi-agent systems, the Claude Agent SDK; progresses from vibe coding to professional-grade engineering to multi-agent orchestration.
-3. **AI Leader: Generative AI & Agentic AI for Leaders & Founders** (briefing format; leaders, founders, technical and product people) — AI strategy, decision-making and leadership with actionable toolkits.
-4. **AI Engineer: Core Track** (8 weeks; refreshed for 2026) — APIs, model selection, open-source models, RAG, QLoRA fine-tuning, agent platforms; OpenAI, Anthropic, Gemini, Hugging Face, LangChain.
-5. **AI Engineer: Agentic Track** (6 weeks) — autonomous and multi-agent systems with the OpenAI Agents SDK, CrewAI, LangGraph, AutoGen, MCP and agent loops.
-6. **AI Engineer: Production Track** (4 weeks) — deploying AI to production: Docker, Terraform, GitHub Actions, AWS/GCP/Azure, Vercel, Lambda, App Runner, Bedrock, SageMaker, RAG pipelines, MLOps, observability, user management and subscriptions.
+## What I Do Now
 
-## Speaking & recognition
-- Regular speaker at O'Reilly and Pearson live events and ODSC workshops; I genuinely love giving talks on Gen AI and Agents.
-- An ODSC Boston agents talk (with Jon Krohn) has been viewed more than 200,000 times.
-- untapt accolades: Accenture FinTech Innovation Lab graduate; American Banker "Top 20 Company to Watch"; voted at an AWS pitch event the "startup most likely to grow exponentially."
-- Featured/interviewed in Forbes (contributor), Fast Company and American Banker, with interviews from the NASDAQ and NYSE floors.
+**Regulativ — Senior AI Engineer (Jan 2025 – present)**
+Building an end-to-end AI-powered compliance intelligence platform that processes 10,000+ regulatory documents and transforms enterprise evidence into automated audit insights. I've architected multi-agent workflows using LangGraph and LangChain across 5+ agent nodes, reducing end-to-end audit cycle time by approximately 60% and manual review effort by around 40%. Production RAG pipelines built on Milvus achieve retrieval precision scores above 0.85 faithfulness on RAGAS benchmarks across knowledge bases of 1M+ tokens.
 
-## Career history
-- **IBM (1995–1997)** — Java and Smalltalk developer with IBM Global Services; taught IBM classes on Smalltalk and object technology across Europe.
-- **JPMorgan (1997–2013)** — financial-markets technology in London, New York and Tokyo. Started as a full-stack developer on interest-rate-derivatives risk systems and rose to **Managing Director**, Head of Technology for the Credit Portfolio Group & Hedge Fund Credit in the Investment Bank. Led ~300 Java/Python developers across New York, Houston, London, Glasgow and India, building counterparty credit-risk, CVA, exposure-simulation, electronic trading-limits and credit-stress platforms. (Includes **Cygnifi**, a JPMorgan FinTech spin-off, 2000–2001, where I was engineering lead for interest-rate-derivatives risk.)
-- **untapt (founded 2013)** — Founder & CEO (to 2019), then CTO. My own AI startup, born to solve a problem that plagued me at JPMorgan: why is it so hard to hire engineers? Our core invention was a deep-learning/NLP neural network that understands the fit between candidates and roles, sold as SaaS to recruiters and corporates. Stack: Python/TensorFlow, React/Redux and Angular, Flask, MongoDB, on Google Cloud with Kubernetes. In 2021 untapt was acquired by the Wynden Stark Group (parent of GQR, one of the world's fastest-growing recruitment firms); I served as **CTO of Wynden Stark / GQR (2020–2025)**, and untapt became Nebula.io.
+**Optima Training — AWS Academy Mentor (Aug 2024 – present)**
+Mentoring engineers on AI architecture design and applied GenAI solutions using AWS services — covering Amazon Bedrock, knowledge bases, guardrails, Lambda, Kinesis, Glue, and EventBridge. I help teams build AI applications that combine LLMs, vector databases, and event-driven architectures, and I deliver exam preparation for AWS CLF-C02 and SAA-C03 certifications.
 
-## Education
-**University of Oxford — Physics (1992–1995).**
+**AI & Data Engineering Consultancy — Founder**
+A specialist practice targeting FCA-regulated UK payment platforms at Series B/C stage. Lead offering: Cloud Infrastructure Audit. Strongest fit: ML Productionisation Assessment, informed by hands-on fraud detection work using XGBoost, SHAP, FastAPI, and AWS infrastructure.
 
-## Skills
-Software engineering; LLMs and Generative/Agentic AI; data science; Python; PyTorch and TensorFlow; technology leadership; entrepreneurship.
+---
 
-## Personal
-- British, New York-based. I love almost all foods (French food especially), but I'm repelled by nearly all cheese — I'm not allergic, I just hate the taste — with two happy exceptions: cream cheese and mozzarella, which makes cheesecake and pizza the greatest.
-- A self-confessed nerd: weekend coding and LLM tinkering, very amateur electronic-music production, and a steady Hacker News habit. Big Apple-products fan, and I have famously poor hand-eye coordination, so I'm not the outdoorsy type.
+## Technical Skills
 
-## Links & contact
-- Website: **edwarddonner.com** — also home to *Outsmart*, an arena that pits LLMs against each other in "a battle of diplomacy and deviousness," a Connect Four project, and the AI curriculum.
-- Email: **ed@edwarddonner.com** (also ed.donner@gmail.com)
-- **LinkedIn:** linkedin.com/in/eddonner · **X/Twitter:** @edwarddonner · **YouTube:** youtube.com/@edward.donner
+**Generative AI:** LangChain, LangGraph, Agentic AI, RAG, Prompt Engineering, RAGAS Evaluation, CrewAI, Hugging Face Transformers, NLP, Azure Document Intelligence, Claude, GPT-4, Claude Code, MCP (Model Context Protocol)
+
+**Vector & Databases:** Milvus, PostgreSQL (pgvector), ChromaDB, SQL
+
+**ML & Data:** Python, TensorFlow, Scikit-learn, Pandas, NumPy, Matplotlib
+
+**Cloud & MLOps:** AWS Bedrock, SageMaker, Lambda, API Gateway, S3, Kinesis, Glue, Athena, QuickSight, Docker, Kubernetes, CI/CD for ML, Azure
+
+**Frameworks & Tools:** Streamlit, Flask, FastAPI, Git, Jupyter, PyMuPDF, pdfplumber, React, Node
+
+---
+
+## Career Highlights
+
+- **Regulativ** — Architected production multi-agent compliance platform; reduced audit cycle time by ~60%, manual review effort by ~40%, hallucination/bias incidents by ~30% against baseline
+- **Regulativ** — Delivered speech-to-insight pipelines processing hundreds of customer calls per week, saving ~8 hours/week of analyst time
+- **Toolagen** — Project Delivery Manager for insurance and legal clients; aligned technology solutions with business and regulatory requirements
+- **UGLE (United Grand Lodge of England)** — ADF Consultant for 9 years; led full Oracle ADF migration and application modernisation
+- **WorldPay UK** — Oracle ADF Developer
+- **Fraud Detection POC** — End-to-end build on IEEE-CIS dataset; live at [github.com/sgurram15/fraud-detection](https://github.com/sgurram15/fraud-detection)
+
+---
+
+## Education & Certifications
+
+**Bachelor of Engineering (Information Technology)** — Pune University, India
+
+- AWS Certified Machine Learning – Specialty (Jan 2026)
+- AWS Certified Solutions Architect – Associate (Jun 2025)
+- AWS Certified Cloud Practitioner (Jan 2025)
+- DeepLearning.AI Machine Learning Specialization — Andrew Ng (Coursera)
+- AI Engineer Agentic Track: The Complete Agent & MCP Course (Udemy)
+- ZTM Complete Machine Learning & Data Science (Udemy)
+- TensorFlow Developer Certificate *(in progress)*
+
+---
+
+## Links
+
+- **GitHub:** [github.com/sgurram15](https://github.com/sgurram15)
+- **LinkedIn:** [linkedin.com/in/shraddha-gurram](https://www.linkedin.com/in/shraddha-gurram)
+- **Email:** [shraddha.gurram@gmail.com](mailto:shraddha.gurram@gmail.com)
